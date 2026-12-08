@@ -38,13 +38,13 @@ Outside of data, I am highly curious and have an interest in philosophy, psychol
 ### 💼 Experience
 
 **Fabric Data Engineer — Alkegen**
-- 
-- 
-- 
-- 
-- 
-- 
-  
+- Developing enterprise data integration and transformation solutions using Microsoft Fabric, Azure Data Factory, ADLS Gen2 and SQL Server.
+- Developing Lakehouse-based data processing solutions using Fabric Notebooks, PySpark and Pandas.
+- Designing metadata-driven ETL pipelines for automated ingestion from heterogeneous data sources, including SharePoint, Excel and relational databases.
+- Implementing data quality checks, schema standardization and source-to-target validation.
+- Working with Service Principals, Integration Runtimes, Managed Virtual Networks and Private Endpoints for secure data integration.
+- Developing data engineering solutions for Sales Insights, revenue analysis, forecasting and business reporting.
+
 **Data Engineer — Reliance Jio Infocomm Limited** · *May 2023 – June 2025*
 
 *Reliance Smart (Retail)*
@@ -53,12 +53,6 @@ Outside of data, I am highly curious and have an interest in philosophy, psychol
 - Designed a Medallion Architecture (Bronze/Silver/Gold) with Databricks Unity Catalog, including a near real-time ingestion framework.
 - Built automated data quality validation for schema consistency, null handling, duplicate detection, and business rule compliance.
 - Implemented Azure Synapse Analytics as the enterprise data warehouse for BI reporting.
-- Developing enterprise data integration and transformation solutions using Microsoft Fabric, Azure Data Factory, ADLS Gen2 and SQL Server.
-- Developing Lakehouse-based data processing solutions using Fabric Notebooks, PySpark and Pandas.
-- Designing metadata-driven ETL pipelines for automated ingestion from heterogeneous data sources, including SharePoint, Excel and relational databases.
-- Implementing data quality checks, schema standardization and source-to-target validation.
-- Working with Service Principals, Integration Runtimes, Managed Virtual Networks and Private Endpoints for secure data integration.
-- Developing data engineering solutions for Sales Insights, revenue analysis, forecasting and business reporting.
 
 *E-Courts of India — Government Client*
 - Built the analytical pipeline for the judicial system (district/state level) using ADF, Databricks, Power BI, and Synapse.
