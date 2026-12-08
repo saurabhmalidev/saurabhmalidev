@@ -37,6 +37,19 @@ Outside of data, I am highly curious and have an interest in philosophy, psychol
 
 ### 💼 Experience
 
+**Fabric Data Engineer — Alkegen**
+- **Alkegen | Microsoft Fabric Data Engineer**
+
+- Developing enterprise data integration and transformation solutions using Microsoft Fabric, Azure Data Factory, ADLS Gen2 and SQL Server.
+- Developing Lakehouse-based data processing solutions using Fabric Notebooks, PySpark and Pandas.
+- Designing metadata-driven ETL pipelines for automated ingestion from heterogeneous data sources, including SharePoint, Excel and relational databases.
+- Developing and optimizing SQL stored procedures, CTEs, window functions and custom UDFs for complex business transformations.
+- Migrating Pandas-based transformation logic to SQL Server for enterprise data warehouse processing.
+- Implementing parameterized pipelines, dynamic datasets and scheduled data orchestration.
+- Implementing data quality checks, schema standardization and source-to-target validation.
+- Working with Service Principals, Integration Runtimes, Managed Virtual Networks and Private Endpoints for secure data integration.
+- Developing data engineering solutions for Sales Insights, revenue analysis, forecasting and business reporting.
+  
 **Data Engineer — Reliance Jio Infocomm Limited** · *May 2023 – June 2025*
 
 *Reliance Smart (Retail)*
